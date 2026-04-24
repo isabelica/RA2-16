@@ -1,0 +1,93 @@
+{
+  "linha": 1,
+  "arvore": {
+    "simbolo": "P",
+    "terminal": false,
+    "filhos": [
+      {
+        "simbolo": "(",
+        "terminal": true,
+        "filhos": []
+      },
+      {
+        "simbolo": "CORPO",
+        "terminal": false,
+        "filhos": [
+          {
+            "simbolo": "E",
+            "terminal": false,
+            "filhos": [
+              {
+                "simbolo": "E_ARITIMETICO",
+                "terminal": false,
+                "filhos": [
+                  {
+                    "simbolo": "10",
+                    "terminal": true,
+                    "filhos": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "simbolo": "CORPO'",
+            "terminal": false,
+            "filhos": [
+              {
+                "simbolo": "E",
+                "terminal": false,
+                "filhos": [
+                  {
+                    "simbolo": "E_ARITIMETICO",
+                    "terminal": false,
+                    "filhos": [
+                      {
+                        "simbolo": "5",
+                        "terminal": true,
+                        "filhos": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "simbolo": "CORPO'",
+                "terminal": false,
+                "filhos": [
+                  {
+                    "simbolo": "E",
+                    "terminal": false,
+                    "filhos": [
+                      {
+                        "simbolo": "OP",
+                        "terminal": false,
+                        "filhos": [
+                          {
+                            "simbolo": "+",
+                            "terminal": true,
+                            "filhos": []
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "simbolo": "CORPO'",
+                    "terminal": false,
+                    "filhos": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "simbolo": ")",
+        "terminal": true,
+        "filhos": []
+      }
+    ]
+  }
+}

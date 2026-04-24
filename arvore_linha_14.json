@@ -1,0 +1,263 @@
+{
+  "linha": 14,
+  "arvore": {
+    "simbolo": "P",
+    "terminal": false,
+    "filhos": [
+      {
+        "simbolo": "(",
+        "terminal": true,
+        "filhos": []
+      },
+      {
+        "simbolo": "CORPO",
+        "terminal": false,
+        "filhos": [
+          {
+            "simbolo": "E",
+            "terminal": false,
+            "filhos": [
+              {
+                "simbolo": "E_ARITIMETICO",
+                "terminal": false,
+                "filhos": [
+                  {
+                    "simbolo": "P",
+                    "terminal": false,
+                    "filhos": [
+                      {
+                        "simbolo": "(",
+                        "terminal": true,
+                        "filhos": []
+                      },
+                      {
+                        "simbolo": "CORPO",
+                        "terminal": false,
+                        "filhos": [
+                          {
+                            "simbolo": "E",
+                            "terminal": false,
+                            "filhos": [
+                              {
+                                "simbolo": "E_ESPECIAL",
+                                "terminal": false,
+                                "filhos": [
+                                  {
+                                    "simbolo": "C",
+                                    "terminal": true,
+                                    "filhos": []
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "simbolo": "CORPO'",
+                            "terminal": false,
+                            "filhos": [
+                              {
+                                "simbolo": "E",
+                                "terminal": false,
+                                "filhos": [
+                                  {
+                                    "simbolo": "E_ARITIMETICO",
+                                    "terminal": false,
+                                    "filhos": [
+                                      {
+                                        "simbolo": "100",
+                                        "terminal": true,
+                                        "filhos": []
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "simbolo": "CORPO'",
+                                "terminal": false,
+                                "filhos": [
+                                  {
+                                    "simbolo": "E",
+                                    "terminal": false,
+                                    "filhos": [
+                                      {
+                                        "simbolo": "OP",
+                                        "terminal": false,
+                                        "filhos": [
+                                          {
+                                            "simbolo": "<",
+                                            "terminal": true,
+                                            "filhos": []
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "simbolo": "CORPO'",
+                                    "terminal": false,
+                                    "filhos": []
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "simbolo": ")",
+                        "terminal": true,
+                        "filhos": []
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "simbolo": "CORPO'",
+            "terminal": false,
+            "filhos": [
+              {
+                "simbolo": "E",
+                "terminal": false,
+                "filhos": [
+                  {
+                    "simbolo": "E_ARITIMETICO",
+                    "terminal": false,
+                    "filhos": [
+                      {
+                        "simbolo": "P",
+                        "terminal": false,
+                        "filhos": [
+                          {
+                            "simbolo": "(",
+                            "terminal": true,
+                            "filhos": []
+                          },
+                          {
+                            "simbolo": "CORPO",
+                            "terminal": false,
+                            "filhos": [
+                              {
+                                "simbolo": "E",
+                                "terminal": false,
+                                "filhos": [
+                                  {
+                                    "simbolo": "E_ESPECIAL",
+                                    "terminal": false,
+                                    "filhos": [
+                                      {
+                                        "simbolo": "C",
+                                        "terminal": true,
+                                        "filhos": []
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "simbolo": "CORPO'",
+                                "terminal": false,
+                                "filhos": [
+                                  {
+                                    "simbolo": "E",
+                                    "terminal": false,
+                                    "filhos": [
+                                      {
+                                        "simbolo": "E_ARITIMETICO",
+                                        "terminal": false,
+                                        "filhos": [
+                                          {
+                                            "simbolo": "10",
+                                            "terminal": true,
+                                            "filhos": []
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "simbolo": "CORPO'",
+                                    "terminal": false,
+                                    "filhos": [
+                                      {
+                                        "simbolo": "E",
+                                        "terminal": false,
+                                        "filhos": [
+                                          {
+                                            "simbolo": "OP",
+                                            "terminal": false,
+                                            "filhos": [
+                                              {
+                                                "simbolo": "+",
+                                                "terminal": true,
+                                                "filhos": []
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "simbolo": "CORPO'",
+                                        "terminal": false,
+                                        "filhos": []
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "simbolo": ")",
+                            "terminal": true,
+                            "filhos": []
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "simbolo": "CORPO'",
+                "terminal": false,
+                "filhos": [
+                  {
+                    "simbolo": "E",
+                    "terminal": false,
+                    "filhos": [
+                      {
+                        "simbolo": "E_ESPECIAL",
+                        "terminal": false,
+                        "filhos": [
+                          {
+                            "simbolo": "FOR",
+                            "terminal": true,
+                            "filhos": []
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "simbolo": "CORPO'",
+                    "terminal": false,
+                    "filhos": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "simbolo": ")",
+        "terminal": true,
+        "filhos": []
+      }
+    ]
+  }
+}

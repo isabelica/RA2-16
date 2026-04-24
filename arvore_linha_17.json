@@ -1,0 +1,47 @@
+{
+  "linha": 17,
+  "arvore": {
+    "simbolo": "P",
+    "terminal": false,
+    "filhos": [
+      {
+        "simbolo": "(",
+        "terminal": true,
+        "filhos": []
+      },
+      {
+        "simbolo": "CORPO",
+        "terminal": false,
+        "filhos": [
+          {
+            "simbolo": "E",
+            "terminal": false,
+            "filhos": [
+              {
+                "simbolo": "E_ESPECIAL",
+                "terminal": false,
+                "filhos": [
+                  {
+                    "simbolo": "A",
+                    "terminal": true,
+                    "filhos": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "simbolo": "CORPO'",
+            "terminal": false,
+            "filhos": []
+          }
+        ]
+      },
+      {
+        "simbolo": ")",
+        "terminal": true,
+        "filhos": []
+      }
+    ]
+  }
+}
